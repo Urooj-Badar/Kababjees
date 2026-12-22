@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kababjees Fried Chicken</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Poppins:wght@500;700&display=swap"
+        rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="CSS/styles.css" />
+</head>
+
+<body id="top">
+    <header class="container-fluid px-3 px-lg-4 mt-5">
+        <nav class="capsule-navbar d-flex align-items-center justify-content-between px-3 px-md-4">
+            <div class="d-flex align-items-center gap-3">
+                <button class="location-pill btn d-flex align-items-center gap-2 text-start" type="button">
+                    <i class="bi bi-geo-alt-fill text-danger fs-5"></i>
+                    <div class="lh-sm">
+                        <div class="fw-bold small text-dark">Change Location</div>
+                        <div class="text-muted" style="font-size: 0.72rem;">FB Area Block 17</div>
+                    </div>
+                    <i class="bi bi-chevron-down small text-muted ms-1"></i>
+                </button>
+
+                <div class="vr d-none d-lg-block text-secondary opacity-25" style="height: 28px;"></div>
+
+                <a href="tel:021111666111"
+                    class="d-none d-md-flex align-items-center gap-2 text-decoration-none text-dark">
+                    <span class="icon-circle bg-danger-subtle text-danger">
+                        <i class="bi bi-phone"></i>
+                    </span>
+                    <div class="lh-sm">
+                        <div class="fw-bold" style="font-size: 0.72rem;">Contact us</div>
+                        <div class="small fw-medium">021-111-666-111</div>
+                    </div>
+                </a>
+            </div>
+
+            <a href="#" class="brand-logo d-none d-sm-block" aria-label="Kababjees Fried Chicken Home">
+                <img src="images/kababjees-logo.webp" alt="Kababjees Fried Chicken" class="navbar-logo-img" />
+            </a>
+
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+                <a href="#" class="complaint-btn d-none d-xxl-flex align-items-center gap-2 text-decoration-none">
+                    <div class="lh-sm">
+                        <div class="fw-bold text-dark small">Submit Your Complaint</div>
+                        <div class="text-muted" style="font-size: 0.65rem;">From Complaint to Care – Share With Us.
+                        </div>
+                    </div>
+                    <span class="mini-icon-box text-danger">
+                        <i class="bi bi-list"></i>
+                    </span>
+                </a>
+
+                <a href="#" class="position-relative text-dark fs-3 lh-1 me-1" aria-label="Cart">
+                    <i class="bi bi-basket2-fill text-danger"></i>
+                    <span
+                        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-badge">0</span>
+                </a>
+
+                <button class="hamburger-btn btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#sideMenu"
+                    aria-controls="sideMenu" aria-label="Open menu">
+                    <i class="bi bi-list fs-4 text-danger"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <div class="offcanvas offcanvas-end side-menu-panel" tabindex="-1" id="sideMenu" aria-labelledby="sideMenuLabel">
+        <div class="offcanvas-header border-bottom">
+            <h6 class="offcanvas-title fw-bold" id="sideMenuLabel">Kababjees Fried Chicken</h6>
+            <button type="button" class="btn-close-circle" data-bs-dismiss="offcanvas" aria-label="Close">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+
+        <div class="offcanvas-body bg-light d-flex flex-column gap-2 pt-3">
+            <a href="#" class="menu-card">
+                <span class="d-flex align-items-center gap-3">
+                    <i class="bi bi-chat-left-text fs-5"></i>
+                    <span>Submit Your Complaint</span>
+                </span>
+                <i class="bi bi-box-arrow-up-right text-muted small"></i>
+            </a>
+            <a href="#" class="menu-card">
+                <span class="d-flex align-items-center gap-3">
+                    <i class="bi bi-geo-alt fs-5"></i>
+                    <span>Our Locations</span>
+                </span>
+                <i class="bi bi-box-arrow-up-right text-muted small"></i>
+            </a>
+            <a href="#" class="menu-card">
+                <span class="d-flex align-items-center gap-3">
+                    <i class="bi bi-file-earmark-text fs-5"></i>
+                    <span>Blogs</span>
+                </span>
+                <i class="bi bi-box-arrow-up-right text-muted small"></i>
+            </a>
+            <a href="#" class="menu-card">
+                <span class="d-flex align-items-center gap-3">
+                    <i class="bi bi-file-earmark-text fs-5"></i>
+                    <span>Bank Discounts</span>
+                </span>
+                <i class="bi bi-box-arrow-up-right text-muted small"></i>
+            </a>
+        </div>
+    </div>
+
+    <main class="container-fluid px-3 px-lg-4 mt-4">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner rounded-4 overflow-hidden">
+                <div class="carousel-item active">
+                    <img src="images/Banner/banner-injected-range.webp" class="hero-img"
+                        alt="Special Deal Banner" />
+                </div>
+                <div class="carousel-item">
+                    <img src="images/Banner/banner-arabic.webp" class="hero-img"
+                        alt="Fried Chicken Mandi Banner" />
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev"
+                aria-label="Previous slide">
+                <span class="carousel-arrow"><i class="bi bi-chevron-left"></i></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next"
+                aria-label="Next slide">
+                <span class="carousel-arrow"><i class="bi bi-chevron-right"></i></span>
+            </button>
+        </div>
+
+        <section class="container-fluid px-3 px-lg-4 mt-4 position-relative">
+            <a href="#cat-start" class="cat-arrow cat-arrow-left d-none d-md-flex" aria-label="Scroll left">
+                <i class="bi bi-chevron-left"></i>
+            </a>
+
+            <div class="category-track d-flex gap-3 gap-md-4 overflow-x-auto px-2 px-md-5 py-2">
+                <a id="cat-start" href="#injected-range" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/injected-range.webp" alt="Injected Range" />
+                    </div>
+                    <span class="cat-label">Injected Range</span>
+                </a>
+                <a href="#the-green-range" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/green-range.webp" alt="THE Green Range" />
+                    </div>
+                    <span class="cat-label">THE Green Range</span>
+                </a>
+                <a href="#arabic-delicacies" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/arabic-delicacies.webp"
+                            alt="Arabic Delicacies" /></div>
+                    <span class="cat-label">Arabic Delicacies</span>
+                </a>
+                <a href="#sando" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/sando.webp" alt="Sando" /></div>
+                    <span class="cat-label">Sando</span>
+                </a>
+                <a href="#exclusive-deals" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/exclusive-deals.webp"
+                            alt="Exclusive Deals" /></div>
+                    <span class="cat-label">Exclusive Deals</span>
+                </a>
+                <a href="#summer-deals" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/summer-deals.webp" alt="Summer Deals" />
+                    </div>
+                    <span class="cat-label">Summer Deals</span>
+                </a>
+                <a href="#new-arrival" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/new-arrivals.webp" alt="New Arrival" />
+                    </div>
+                    <span class="cat-label">New Arrival</span>
+                </a>
+                <a href="#meal-deals" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/meals-deals.webp" alt="Meal Deals" /></div>
+                    <span class="cat-label">Meal Deals</span>
+                </a>
+                <a href="#premium-burgers" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/premium-burger.webp"
+                            alt="Premium Burgers" /></div>
+                    <span class="cat-label">Premium Burgers</span>
+                </a>
+                <a href="#lacha-paratha" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/paratha-burger.webp"
+                            alt="Lacha Paratha Burger" /></div>
+                    <span class="cat-label">Lacha Paratha Burger</span>
+                </a>
+                <a href="#signature-roll" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/signature-roll.webp"
+                            alt="Our Signature Roll Range" /></div>
+                    <span class="cat-label">Our Signature Roll Range</span>
+                </a>
+                <a href="#family-deals" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/exclusive-family-deals.webp"
+                            alt="Exclusive Family Deals" /></div>
+                    <span class="cat-label">Exclusive Family Deals</span>
+                </a>
+                <a href="#burgers-deals" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/burgers-deals.webp"
+                            alt="Burgers &amp; Deals" /></div>
+                    <span class="cat-label">Burgers &amp; Deals</span>
+                </a>
+                <a href="#korean-range" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/korean-range.webp"
+                            alt="The Original Korean Range" /></div>
+                    <span class="cat-label">The Original Korean Range</span>
+                </a>
+                <a href="#wing-it" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/wing-it.webp"
+                            alt="Wing it (8 Pc Buckets)" /></div>
+                    <span class="cat-label">Wing it (8 Pc Buckets)</span>
+                </a>
+                <a href="#something-sweet" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/sweet.webp" alt="Something Sweet" /></div>
+                    <span class="cat-label">Something Sweet</span>
+                </a>
+                <a href="#fishtastic" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/fish.webp" alt="It's Fishtastic" /></div>
+                    <span class="cat-label">It's Fishtastic</span>
+                </a>
+                <a href="#chicky-bites" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/chicky-bites.webp" alt="Chicky Bites" />
+                    </div>
+                    <span class="cat-label">Chicky Bites</span>
+                </a>
+                <a href="#shakes" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/snakes.webp" alt="Ice Cream Shakes" /></div>
+                    <span class="cat-label">Ice Cream Shakes</span>
+                </a>
+                <a href="#snacks" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/snakes.webp" alt="Snacks" /></div>
+                    <span class="cat-label">Snacks</span>
+                </a>
+                <a id="cat-end" href="#beverages" class="cat-card text-decoration-none">
+                    <div class="cat-img-box"><img src="images/category-icon/beverages.webp" alt="Beverages" /></div>
+                    <span class="cat-label">Beverages</span>
+                </a>
+            </div>
+
+            <a href="#cat-end" class="cat-arrow cat-arrow-right d-none d-md-flex" aria-label="Scroll right">
+                <i class="bi bi-chevron-right"></i>
+            </a>
+        </section>
+
+        <section class="container-fluid px-3 px-lg-4 mt-4 mb-4">
+            <form class="search-pill mx-auto" role="search" onsubmit="return false;">
+                <span class="search-icon-left" aria-hidden="true"><i class="bi bi-search"></i></span>
+                <input type="search" class="search-input" placeholder="Search for Injected Long Red..."
+                    aria-label="Search menu items" />
+                <button type="submit" class="search-submit-btn" aria-label="Submit search">
+                    <i class="bi bi-arrow-right"></i>
+                </button>
+            </form>
+        </section>
+
+        <section class="container-fluid px-3 px-lg-4 mt-4 mb-5">
+            <h2 class="popular-heading d-flex align-items-center gap-2 mb-1">
+                    <i class="bi bi-fire text-warning fs-4"></i>
+                    <span>POPULAR <span class="text-danger">ITEMS</span></span>
+                </h2>
+            <p class="text-muted small mb-3">Most Ordered Right Now</p>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                <div class="col">
+                    <div class="product-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/friedchicken.webp" alt="Zing Chicken Strips 4PCS" />
+                        </div>
+                        <div class="pt-2 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-2">ZING CHICKEN STRIPS 4PCS</h3>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 550</span>
+                                <button type="button" class="add-btn" aria-label="Add Zing Chicken Strips 4PCS to cart">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="injected-range" class="container-fluid px-3 px-lg-4 mt-4 mb-5">
+            <a href="injected-broast.html"
+                class="category-banner d-block rounded-4 overflow-hidden mb-4"
+                aria-label="View Injected Broast">
+                <img src="images/injected-broast/injected-range-page.webp" class="hero-img"
+                    alt="Spicy Injected Range – Asli Maza to Andar Hai" />
+            </a>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+                <div class="col">
+                    <div class="menu-item-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/injected-broast/Arabic-Broast-QTR -Chest-Wing.webp"
+                                alt="Arabic Broast Qtr Chest &amp; Wing" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">ARABIC BROAST QTR CHEST &amp; WINGS</h3>
+                            <p class="product-desc mb-3">Arabic injected broast (2 pieces – chest &amp; wing), served
+                                with fries, Al Baik sauce and a dinner roll.</p>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 850</span>
+                                <button type="button" class="add-btn"
+                                    aria-label="Add Arabic Broast Qtr Chest &amp; Wing">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="menu-item-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/injected-broast/Arabic-Broast-QTR -Leg.webp"
+                                alt="Arabic Broast Qtr Leg &amp; Thigh" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">ARABIC BROAST QTR LEG &amp; THIGH</h3>
+                            <p class="product-desc mb-3">Arabic injected broast (2 pieces – leg &amp; thigh), served
+                                with fries, Al Baik sauce and a dinner roll.</p>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 850</span>
+                                <button type="button" class="add-btn"
+                                    aria-label="Add Arabic Broast Qtr Leg &amp; Thigh">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="menu-item-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/injected-broast/Arabic-Broast-Half.webp" alt="Arabic Broast Half" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">ARABIC BROAST HALF</h3>
+                            <p class="product-desc mb-3">Arabic injected broast (4 pieces – chest, wing, thigh &amp;
+                                leg), served with fries, 2 Al Baik sauces and 2 dinner rolls.</p>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 1600</span>
+                                <button type="button" class="add-btn" aria-label="Add Arabic Broast Half">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="menu-item-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/injected-broast/Arabic-Broast-full.webp" alt="Arabic Broast Full" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">ARABIC BROAST FULL</h3>
+                            <p class="product-desc mb-3">Arabic injected broast (8 pieces – 2 chest, 2 wings, 2 thighs
+                                &amp; 2 legs), served with fries, 4 Al Baik sauces and 4 dinner rolls.</p>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 3200</span>
+                                <button type="button" class="add-btn" aria-label="Add Arabic Broast Full">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="menu-item-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/injected-broast/Arabic-Nuggets-6-Pcs.webp" alt="Arabic Nuggets 6 Pcs" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">ARABIC NUGGETS 6 PCS</h3>
+                            <p class="product-desc mb-3">6 pieces of Arabic nuggets served with fries, Al Baik sauce and
+                                a dinner roll.</p>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 850</span>
+                                <button type="button" class="add-btn" aria-label="Add Arabic Nuggets 6 Pcs">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="menu-item-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/injected-broast/injected-red-snapper.webp"
+                                alt="Injected Red Snapper Fish Fillet" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">INJECTED RED SNAPPER FISH FILLET</h3>
+                            <p class="product-desc mb-3">Injected red snapper fish fillet served with fries and tartar
+                                sauce.</p>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 990</span>
+                                <button type="button" class="add-btn" aria-label="Add Injected Red Snapper Fish Fillet">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="menu-item-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/injected-broast/Injected-Long-Red-Snapper-Fish-Burger.webp"
+                                alt="Injected Long Red Snapper Fish Burger" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">INJECTED LONG RED SNAPPER FISH BURGER</h3>
+                            <p class="product-desc mb-3">Injected red snapper fish fillet served in a long burger bun.
+                            </p>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 990</span>
+                                <button type="button" class="add-btn"
+                                    aria-label="Add Injected Long Red Snapper Fish Burger">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="arabic-delicacies" class="container-fluid px-3 px-lg-4 mt-4 mb-5">
+            <a href="arabic-delicacies.html"
+                class="category-banner d-block rounded-4 overflow-hidden mb-4"
+                aria-label="View Arabic Delicacies">
+                <img src="images/Arabic-Delicacies/Arabic-Delicacies.webp" class="hero-img"
+                    alt="Arabic Delicacies – Rich Arabic Flavors, Authentic Taste" />
+            </a>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                <div class="col">
+                    <div class="menu-item-card arabic-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/Arabic-Delicacies/Fried-Fish-Mandi.webp" alt="Fried Fish Mandi" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">FRIED FISH MANDI</h3>
+                            <p class="product-desc mb-3">Golden, crispy fried fish served over a bed of aromatic
+                                Arabic-style Mandi rice, infused with traditional spices for a rich and flavorful
+                                experience.</p>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 1520</span>
+                                <button type="button" class="add-btn" aria-label="Add Fried Fish Mandi">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="menu-item-card arabic-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/Arabic-Delicacies/Fried-Fish-Madbee.webp" alt="Fried Fish Madabee" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">FRIED FISH MADABEE</h3>
+                            <p class="product-desc mb-3">Crispy, golden-fried fish paired with flavorful Arabic-style
+                                Madabee rice, seasoned with a special blend of spices for a deliciously satisfying
+                                Middle Eastern feast.</p>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 1580</span>
+                                <button type="button" class="add-btn" aria-label="Add Fried Fish Madabee">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="menu-item-card arabic-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/Arabic-Delicacies/CLASSIC-FRIED PLAIN-CHICKEN MANDI.webp"
+                                alt="Classic Fried Plain Chicken Mandi" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">CLASSIC FRIED PLAIN CHICKEN MANDI</h3>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">
+                                    <span class="price-from">FROM</span> RS. 1190
+                                </span>
+                                <button type="button" class="add-btn"
+                                    aria-label="Add Classic Fried Plain Chicken Mandi">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="menu-item-card arabic-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/Arabic-Delicacies/SPICY-FRIED-CHICKEN-MADABEE.webp"
+                                alt="Spicy Fried Chicken Madabee" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">SPICY FRIED CHICKEN MADABEE</h3>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">
+                                    <span class="price-from">FROM</span> RS. 1190
+                                </span>
+                                <button type="button" class="add-btn" aria-label="Add Spicy Fried Chicken Madabee">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="menu-item-card arabic-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/Arabic-Delicacies/SPICY-FRIED-CHICKEN-MADABEE.webp"
+                                alt="Smoky Fried Chicken Mandi" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">SMOKY FRIED CHICKEN MANDI</h3>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 1280</span>
+                                <button type="button" class="add-btn" aria-label="Add Smoky Fried Chicken Mandi">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="menu-item-card arabic-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/Arabic-Delicacies/EXTRA-MANDI-RICE.webp" alt="Extra Mandi Rice" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">EXTRA MANDI RICE</h3>
+                            <p class="product-desc mb-3">An additional serving of our fragrant, flavorful Mandi rice,
+                                perfectly seasoned with traditional Arabian spices.</p>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 420</span>
+                                <button type="button" class="add-btn" aria-label="Add Extra Mandi Rice">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sando" class="container-fluid px-3 px-lg-4 mt-4 mb-5">
+            <a href="sando.html" class="category-banner d-block rounded-4 overflow-hidden mb-4"
+                aria-label="View Sando">
+                <img src="images/Sando/Sando.webp" class="hero-img"
+                    alt="Sando – Crispy outside, loaded inside!" />
+            </a>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+                <div class="col">
+                    <div class="menu-item-card arabic-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/Sando/Herb-Sandwich.webp" alt="Herb &amp; Mint Chicken Sando" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">HERB &amp; MINT CHICKEN SANDO</h3>
+                            <p class="product-desc mb-3">A crispy chicken fillet infused with refreshing herbs and mint,
+                                layered...</p>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 720</span>
+                                <button type="button" class="add-btn" aria-label="Add Herb &amp; Mint Chicken Sando">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="menu-item-card arabic-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/Sando/Herb-Sandwich.webp" alt="Nashville Sando" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">NASHVILLE SANDO</h3>
+                            <p class="product-desc mb-3">Crispy, juicy chicken fillet coated in bold Nashville-style
+                                spices, tucked...</p>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 720</span>
+                                <button type="button" class="add-btn" aria-label="Add Nashville Sando">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="menu-item-card arabic-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/Sando/Double-Sandwich.webp" alt="2 Nashville Sando" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">2 NASHVILLE SANDO</h3>
+                            <p class="product-desc mb-3">Get 2 Nashville Sando in Just 1200pkr</p>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 1300</span>
+                                <button type="button" class="add-btn" aria-label="Add 2 Nashville Sando">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="menu-item-card arabic-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/Sando/Double-Sandwich.webp" alt="2 Herb &amp; Mint Sando" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">2 HERB &amp; MINT SANDO</h3>
+                            <p class="product-desc mb-3">Get 2 Herb &amp; Mint Sando in just 1200pkr</p>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 1300</span>
+                                <button type="button" class="add-btn" aria-label="Add 2 Herb &amp; Mint Sando">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="menu-item-card arabic-card h-100 d-flex flex-column">
+                        <div class="product-img-box">
+                            <img src="images/Sando/Double-Sandwich.webp"
+                                alt="1 Nashville &amp; 1 Herb &amp; Mint Sando" />
+                        </div>
+                        <div class="pt-3 d-flex flex-column flex-grow-1">
+                            <h3 class="product-title mb-1">1 NASHVILLE &amp; 1 HERB &amp;...</h3>
+                            <p class="product-desc mb-3">Get 1 Nashville &amp; 1 Herb &amp; Mint Sando in just 1200pkr
+                            </p>
+                            <div class="mt-auto d-flex align-items-center justify-content-between">
+                                <span class="product-price">RS. 1300</span>
+                                <button type="button" class="add-btn"
+                                    aria-label="Add 1 Nashville &amp; 1 Herb &amp; Mint Sando">
+                                    <i class="bi bi-plus-lg"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="site-footer mt-5 overflow-hidden">
+            <div class="container-fluid px-3 px-lg-5 pt-5 pb-3">
+                <div class="row g-4 align-items-start justify-content-between">
+                    <div class="col-12 col-md-3 text-center text-md-start">
+                        <img src="images/kababjees-logo.webp" alt="Kababjees Fried Chicken" class="footer-logo-img" />
+                    </div>
+
+                    <div class="col-12 col-sm-4 col-md-3">
+                        <h4 class="footer-heading">Contact us</h4>
+                        <div class="d-flex flex-column gap-2 small">
+                            <a href="tel:021111666111" class="footer-contact-item text-decoration-none">
+                                <i class="bi bi-telephone-fill text-danger"></i>
+                                <span>021-111-666-111</span>
+                            </a>
+                            <div class="footer-contact-item">
+                                <i class="bi bi-geo-alt-fill text-danger"></i>
+                                <span>FB Area</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-4 col-md-2">
+                        <h4 class="footer-heading">Follow us</h4>
+                        <div class="d-flex align-items-center gap-2">
+                            <a href="#" class="footer-social-btn" aria-label="Facebook">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                            <span class="text-muted opacity-50">|</span>
+                            <a href="#" class="footer-social-btn" aria-label="Instagram">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-4 col-md-3">
+                        <h4 class="footer-heading">Help</h4>
+                        <div class="d-flex flex-column gap-2 small">
+                            <a href="#" class="footer-link">Submit Your Complaint</a>
+                            <a href="#" class="footer-link">Our Locations</a>
+                            <a href="#" class="footer-link">Blogs</a>
+                            <a href="#" class="footer-link">Bank Discounts</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-food-strip">
+                <img src="images/footerbg.webp" alt="Kababjees Fried Chicken menu spread" class="w-100 d-block" />
+            </div>
+
+            <div class="footer-bottom-bar py-2 px-3 px-lg-5">
+                <div class="d-flex flex-wrap align-items-center justify-content-center gap-2 small text-white">
+                    <span>
+                        <strong>indol</strong><span class="text-warning fw-bold">j</span>
+                        <span class="opacity-75 mx-1">FROM</span>
+                        <span class="fw-semibold">keenu</span>
+                    </span>
+                    <span class="opacity-50">|</span>
+                    <a href="#" class="footer-bottom-link">PRIVACY POLICY</a>
+                    <span class="opacity-50">|</span>
+                    <a href="#" class="footer-bottom-link">FAQS</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <a href="#top" class="back-to-menu-btn text-decoration-none">
+        <i class="bi bi-arrow-left"></i>
+        <span>Back to Menu</span>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,497 @@
+:root {
+    --kfc-red: #d71920;
+    --kfc-red-hover: #b8141a;
+    --kfc-red-soft: #fde8e8;
+    --kfc-red-soft-hover: #fbd5d5;
+    --bg-surface: #f3f3f3;
+    --bg-white: #ffffff;
+    --border-light: #e6e6e6;
+    --border-subtle: #ececec;
+    --text-dark: #111111;
+    --radius-pill: 50px;
+    --radius-card: 12px;
+    --radius-btn: 10px;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg-white);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.capsule-navbar {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-pill);
+    min-height: 76px;
+    position: relative;
+}
+
+.location-pill,
+.complaint-btn {
+    background-color: var(--bg-white);
+    border: 1px solid var(--border-light);
+}
+
+.location-pill {
+    border-radius: 30px;
+    padding: 6px 14px;
+}
+
+.complaint-btn {
+    border-radius: var(--radius-card);
+    padding: 6px 12px;
+}
+
+.location-pill:hover,
+.complaint-btn:hover {
+    background-color: #fafafa;
+}
+
+.icon-circle {
+    width: 34px;
+    height: 34px;
+    border-radius: var(--radius-btn);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.capsule-navbar .brand-logo {
+    position: absolute;
+    left: 50%;
+    top: 40%;
+    transform: translate(-50%, -56%);
+    z-index: 10;
+}
+
+.navbar-logo-img {
+    height: 104px;
+    width: auto;
+    display: block;
+}
+
+.mini-icon-box {
+    background-color: var(--kfc-red-soft);
+    border-radius: 6px;
+    padding: 2px 6px;
+    font-size: 0.9rem;
+}
+
+.cart-badge {
+    font-size: 0.65rem;
+    padding: 4px 6px;
+}
+
+.hamburger-btn {
+    background-color: var(--kfc-red-soft);
+    border: none;
+    border-radius: var(--radius-btn);
+    width: 40px;
+    height: 40px;
+    padding: 0;
+}
+
+.hamburger-btn:hover {
+    background-color: var(--kfc-red-soft-hover);
+}
+
+.side-menu-panel {
+    width: 320px;
+}
+
+.btn-close-circle {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid var(--border-light);
+    background-color: #f8f9fa;
+}
+
+.menu-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--bg-white);
+    color: var(--text-dark);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 14px 16px;
+    border-radius: var(--radius-btn);
+    border: 1px solid var(--border-subtle);
+}
+
+.menu-card:hover {
+    background-color: #f1f1f1;
+    color: var(--kfc-red);
+}
+
+.hero-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.carousel-arrow {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.85);
+    color: var(--text-dark);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.category-track {
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.category-track::-webkit-scrollbar {
+    display: none;
+}
+
+.cat-card {
+    width: 116px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.cat-img-box {
+    width: 92px;
+    height: 92px;
+    background-color: var(--bg-white);
+    border-radius: 18px;
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+
+.cat-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+}
+
+.cat-card:hover .cat-img-box {
+    transform: translateY(-3px);
+}
+
+.cat-label {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.15;
+    color: #ff3b30;
+}
+
+.cat-arrow {
+    position: absolute;
+    top: 40px;
+    transform: translateY(-50%);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-light);
+    color: var(--text-dark);
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    z-index: 5;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.cat-arrow-left {
+    left: 20px;
+}
+
+.cat-arrow-right {
+    right: 20px;
+}
+
+.search-pill {
+    max-width: 560px;
+    width: 100%;
+    height: 56px;
+    padding: 6px;
+    background-color: var(--bg-white);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-pill);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-pill:focus-within {
+    border-color: var(--kfc-red);
+}
+
+.search-icon-left,
+.search-submit-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+
+.search-icon-left {
+    background-color: var(--kfc-red);
+    color: var(--bg-white);
+}
+
+.search-input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--text-dark);
+    font-size: 0.95rem;
+}
+
+.search-submit-btn {
+    border: none;
+    background-color: var(--kfc-red);
+    color: var(--bg-white);
+}
+
+.search-submit-btn:hover {
+    background-color: var(--kfc-red-hover);
+}
+
+.popular-heading {
+    font-family: "Bowlby One SC", sans-serif;
+    font-size: 2.1rem;
+    line-height: 1.05;
+}
+
+.product-card {
+    background-color: var(--bg-white);
+    border-radius: 16px;
+    transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-3px);
+}
+
+.product-img-box {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: var(--kfc-red);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.product-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.25s ease;
+}
+
+.product-card:hover .product-img-box img,
+.menu-item-card:hover .product-img-box img {
+    transform: scale(1.06);
+}
+
+.product-title {
+    font-family: "Bowlby One SC", sans-serif;
+    font-size: 1rem;
+    color: var(--text-dark);
+}
+
+.product-price {
+    font-family: "Poppins", sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #555555;
+}
+
+.add-btn {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--kfc-red);
+    color: var(--bg-white);
+}
+
+.add-btn:hover {
+    background-color: var(--kfc-red-hover);
+    transform: scale(1.05);
+}
+
+.category-banner {
+    transition: transform 0.2s ease;
+}
+
+.category-banner:hover {
+    transform: translateY(-2px);
+}
+
+#injected-range,
+#arabic-delicacies,
+#sando {
+    scroll-margin-top: 72px;
+}
+
+.menu-item-card {
+    background-color: var(--bg-white);
+    border: 1px solid var(--border-light);
+    border-radius: 22px;
+    padding: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.menu-item-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.menu-item-card .product-img-box {
+    border-radius: 16px;
+}
+
+.product-desc {
+    font-family: "Poppins", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #555555;
+}
+
+.arabic-card {
+    border-color: #f3c4c6;
+}
+
+.arabic-card .product-img-box {
+    background-color: #111111;
+}
+
+.arabic-card .product-title {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.price-from {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #555555;
+    margin-right: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.site-footer {
+    border-top: 1px solid var(--border-light);
+    border-radius: 24px 24px 0 0;
+}
+
+.footer-logo-img {
+    height: 118px;
+    width: auto;
+}
+
+.footer-heading {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 12px;
+}
+
+.footer-contact-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #333333;
+    font-weight: 500;
+}
+
+.footer-social-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: var(--kfc-red);
+    color: var(--bg-white);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.footer-social-btn:hover {
+    background-color: var(--kfc-red-hover);
+    color: var(--bg-white);
+}
+
+.footer-link {
+    color: #333333;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.footer-link:hover {
+    color: var(--kfc-red);
+}
+
+.footer-food-strip img {
+    max-height: 220px;
+    object-fit: contain;
+    object-position: bottom center;
+}
+
+.footer-bottom-bar {
+    background-color: var(--kfc-red);
+}
+
+.footer-bottom-link {
+    color: var(--bg-white);
+    text-decoration: underline;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+.footer-bottom-link:hover {
+    color: #ffe5e6;
+}
+
+.back-to-menu-btn {
+    position: fixed;
+    right: 20px;
+    bottom: 56px;
+    z-index: 30;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: var(--radius-pill);
+    background-color: var(--kfc-red);
+    color: var(--bg-white);
+    font-family: "Poppins", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.back-to-menu-btn:hover {
+    background-color: var(--kfc-red-hover);
+    color: var(--bg-white);
+}
